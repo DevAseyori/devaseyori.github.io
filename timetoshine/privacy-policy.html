@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!--
+  The version for the first release, which has no ads (the decision of 2026-12-16): the app holds
+  no advertising library, so everything about ads is gone from this text. The version with ads is
+  in the repository's history (commit b8d5925).
+  Before this page goes up, look at section 1 and 12: they name the controller as "Wavori (Walid)"
+  with an email address and no postal address. Whether that is enough is the publisher's own legal
+  call; the GDPR asks for the controller's identity and contact details (Art. 13(1)(a)).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TimeToShine - Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1c1c1c; background: #fafafa; margin: 0; padding: 24px 16px; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; background: #fff; padding: 32px 28px; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; border-bottom: 1px solid #e6e6e6; padding-bottom: 4px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 6px; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 20px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 10px 0 16px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid #e0e0e0; }
+  th { background: #f3f3f3; }
+  nav ol { columns: 2; column-gap: 24px; padding-left: 20px; }
+  nav li { break-inside: avoid; }
+  .note { background: #fff8e1; border-left: 4px solid #f2b400; padding: 10px 14px; margin: 14px 0; }
+  code { background: #f3f3f3; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 32px; font-size: .85rem; color: #666; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">TimeToShine &middot; December 17, 2026</p>
+
+<p>This Privacy Policy explains what TimeToShine (&ldquo;TimeToShine&rdquo;, &ldquo;the app&rdquo;,
+&ldquo;we&rdquo;, &ldquo;us&rdquo;) does with your data. TimeToShine is an alarm clock for Android that
+wakes you with light: before the alarm rings, the screen and the torch brighten like a sunrise. The app
+is offered by the controller named under <a href="#controller">Controller</a>.</p>
+
+<p>The short version: your alarms never leave your phone. The app has no accounts and we run no server
+for it. It is free and shows no ads: it contains no advertising library and uses no advertising
+identifier. We run no analytics. When something breaks, the app sends an error report to Sentry so we
+can fix it, which you can switch off in its settings (see <a href="#errors">2.2</a>). The app asks
+Google Firebase, from its first start, whether this version may still be used, whether the app is closed
+for maintenance and whether there is a note to show on the list of your alarms; it tells Firebase
+nothing about you or your alarms (see <a href="#appstatus">2.3</a>). We do not sell data.</p>
+
+<nav>
+<ol>
+  <li><a href="#controller">Controller</a></li>
+  <li><a href="#data">What data we process, and why</a></li>
+  <li><a href="#device">Data that stays on your device</a></li>
+  <li><a href="#storage">Where the data is stored (Sentry, Google Firebase)</a></li>
+  <li><a href="#sharing">Sharing</a></li>
+  <li><a href="#retention">How long we keep data</a></li>
+  <li><a href="#deletion">Deleting your data</a></li>
+  <li><a href="#security">Security</a></li>
+  <li><a href="#rights">Your rights</a></li>
+  <li><a href="#children">Children</a></li>
+  <li><a href="#changes">Changes to this policy</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ol>
+</nav>
+
+<h2 id="controller">1. Controller</h2>
+<p>The controller within the meaning of the General Data Protection Regulation (GDPR) is:</p>
+<p>
+  Wavori (Walid)<br>
+  Email: <a href="mailto:devaseyori@gmail.com">devaseyori@gmail.com</a>
+</p>
+<p>We have not appointed a data protection officer, because we are not required to. Questions about this
+policy and requests concerning your data go to the address above.</p>
+
+<h2 id="data">2. What data we process, and why</h2>
+
+<h3 id="alarms">2.1 Your alarms</h3>
+<p>An alarm is its time, the days it repeats on, the name you gave it, the sound you picked from your
+phone's own list, whether it vibrates, and how long its sunrise and its snooze last. Your alarms are
+stored on your phone only, in the app's private storage, and are never sent to us or to anybody else. We
+cannot see them. The same holds for whether an alarm is ringing, was snoozed or was stopped.</p>
+<p>To ring at the set time, to show the sunrise over the lock screen and to switch the torch on, the app
+uses functions of Android (see <a href="#not">2.4</a>). None of them sends anything off the phone.</p>
+
+<h3 id="errors">2.2 Error reports</h3>
+<p>When something goes wrong, the app sends an error report to <a href="#storage">Sentry</a>, from its
+first start on. While nothing goes wrong, nothing is sent. A report
+is a crash of the app or an error the app did not expect: the error message and the place in the code
+where it happened (the stack trace).</p>
+<p>Each report also holds:</p>
+<ul>
+  <li>short lines about what the app was doing before it: that the questions of
+      <a href="#appstatus">2.3</a> could not be asked or answered. These lines travel only with the
+      next report, never on their own;</li>
+  <li>a random identifier Sentry's library creates for this installation of the app;</li>
+  <li>what Sentry's library records about the device by itself: make and model, operating system and
+      its version, whether the phone is rooted, the screen's size, the memory, the free storage and
+      the battery level, the device's language and time zone, and the app's version and the libraries
+      it is built with.</li>
+</ul>
+<p>A report does not hold your alarms or their names, anything you typed, your screen or what you
+tapped; the app does not count your sessions, measure how you use it or record the screen. The app does
+not put your IP address into a report, and we have set Sentry not to store the address a report arrives
+from. Until a report is sent, the app keeps it in its private storage on your phone, so a report written
+without a connection is sent at a later start.</p>
+<p><strong>Switching them off:</strong> open <em>Settings</em> (the gear on the alarm list) and untick
+<em>Send error reports</em>. From that moment the app sends nothing more to Sentry, and from the next
+start Sentry's library is not started at all. Uninstalling the app ends all reports at once.</p>
+<p><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (our legitimate interest in finding and fixing
+errors that break the alarm clock for the people who rely on it). You can object at any time (Art. 21
+GDPR) with the switch above or by writing to us.</p>
+
+<h3 id="appstatus">2.3 Notices about the app itself (Google Firebase)</h3>
+<p>TimeToShine asks <a href="#storage">Google Firebase</a> (its Remote Config service) whether there is
+something every user has to be told about the app itself; today that is whether this version may still
+be used or has to be updated from the store first (a version with a serious fault, for example one whose
+alarms might not ring, must be replaceable), whether the app is closed for planned maintenance (and
+until when), and whether there is a short note to show on the list of your alarms (news, a notice about
+a problem). The app asks when it starts, from its very first start on, again when you come back to it, and
+while it is open it stays connected to Firebase so such a notice reaches it within a few minutes.</p>
+<p>A request holds: a random identifier Firebase creates for this installation of the app (the
+Firebase installation ID) and a token for it; the app's Firebase ID, package name, version and build
+number; the version of the operating system; the device's language, region setting and time zone; the
+version of Firebase's library; and the IP address of the connection. It holds nothing about your
+alarms, when you get up or anything you do in the app: the app sends Firebase no user id. What comes
+back is the same for every user of a version, and the app keeps the last answer on your phone. A note on
+the list of your alarms may carry a link; only when you tap it does your browser open that page, and the
+app sends it nothing of its own. If you close a note, the app remembers that on your phone only.</p>
+<p><strong>Your alarms do not depend on any of this.</strong> They are kept and rung by your phone:
+an alarm you set rings at its time whether or not the app could reach Firebase, and also while the app
+is closed for an update or for maintenance.</p>
+<p><strong>Legal basis:</strong> Art. 6(1)(f) GDPR (our legitimate interest in telling every user at
+once that a version must be updated or that the app is closed for the moment). The app uses Firebase for
+nothing else: no Google Analytics, no advertising identifier, no crash reports (those go to Sentry, see
+<a href="#errors">2.2</a>).</p>
+
+<h3 id="not">2.4 What we do not collect</h3>
+<p>TimeToShine has no accounts and no server of ours, contains no analytics library (the error reports
+of <a href="#errors">2.2</a> are about errors, not about how you use the app; Firebase is used for the
+notices of <a href="#appstatus">2.3</a> only) and no advertising library. It shows no ads and does not
+read your phone's advertising ID. We do not collect your location, contacts, photos, microphone, health
+or payment data. There are no in-app purchases.</p>
+<p>What the app asks of Android, and why:</p>
+<table>
+  <tr><th>Permission</th><th>What it is for</th></tr>
+  <tr><td>Notifications</td><td>The alarm's notifications, which Android asks you to allow: the one
+  with Stop and Snooze while an alarm is due, a quiet note that an alarm rings within the next
+  hour, with a button to skip it, and the notes about a snoozed and about a missed alarm. Nothing else
+  is ever notified.</td></tr>
+  <tr><td>Alarms at an exact time, starting after a restart of the phone</td><td>Ringing at the minute
+  you set, and setting your alarms again after the phone was switched off.</td></tr>
+  <tr><td>Showing over the lock screen, keeping the phone awake, a foreground service,
+  vibration</td><td>The sunrise and the ring: the screen comes on, the alarm rings and vibrates until
+  you stop it. Only while one of your alarms is due.</td></tr>
+  <tr><td>Network access, and seeing whether there is a network</td><td>The error reports and the
+  notices of <a href="#appstatus">2.3</a>. The alarm itself needs no network.</td></tr>
+</table>
+<p>The torch is switched on through Android's camera service, which needs no camera permission: the app
+cannot take pictures or record anything. The alarm sound is chosen in your phone's own sound picker; the
+app keeps the sound's name and its address on the phone, not the sound. Should any of this change, this
+policy and the Data safety section on Google Play will be updated before the change ships.</p>
+
+<h3 id="play">2.5 Google Play</h3>
+<p>You install TimeToShine through Google Play. What Google collects when you do so (for example your
+Google account, device information and installation statistics) is governed by
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; we receive only aggregate,
+anonymous statistics from the Play Console.</p>
+
+<h2 id="device">3. Data that stays on your device</h2>
+<p>The app keeps the following on your phone only, in its private storage, and never sends it to us:
+your alarms and what each is doing (see <a href="#alarms">2.1</a>); your settings (the language and the
+time format you chose, Less motion, and whether error reports may be sent; without a choice the app
+reads your phone's language and clock on the phone and stores nothing); that you have gone through the
+app's introduction; the Firebase installation ID, the last answer about the app and which notes you
+closed (see <a href="#appstatus">2.3</a>). Uninstalling the app removes all of it.</p>
+<p>If Android's backup is switched on for your phone, Android may include the app's data in the backup
+it keeps in your own Google account, as it does for other apps. That is a function of Android between
+you and Google; we have no access to it.</p>
+
+<h2 id="storage">4. Where the data is stored (Sentry, Google Firebase)</h2>
+<p>The error reports (<a href="#errors">2.2</a>) go to <strong>Sentry</strong>, a service of Functional
+Software, Inc., 45 Fremont Street, 8th Floor, San Francisco, CA 94105, USA
+(<a href="https://sentry.io/privacy/">privacy policy</a>), which processes them on our behalf under its
+data processing addendum (Art. 28 GDPR). We use Sentry's <strong>EU region</strong>: the reports are
+stored in Frankfurt, Germany. Sentry may still access them from the USA, for example to support or
+secure the service; Functional Software, Inc. is certified under the EU-U.S. Data Privacy Framework
+(Art. 45 GDPR), and its data processing addendum includes the EU standard contractual clauses
+(Art. 46 GDPR).</p>
+<p>The questions about the app itself (<a href="#appstatus">2.3</a>) go to <strong>Google
+Firebase</strong> (Remote Config and Firebase Installations), services of Google Ireland Limited, Gordon
+House, Barrow Street, Dublin 4, Ireland (<a href="https://firebase.google.com/support/privacy">privacy
+and security in Firebase</a>), which processes them on our behalf under the Firebase Data Processing and
+Security Terms (Art. 28 GDPR). Google may also process them in the USA (Google LLC); Google LLC is
+certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR), and the terms include the EU standard
+contractual clauses (Art. 46 GDPR).</p>
+<h2 id="sharing">5. Sharing</h2>
+<p>We share your data with nobody except Sentry and Google Firebase as described above, which process it
+on our behalf. We disclose data to authorities only when a valid legal request obliges us to
+(Art. 6(1)(c) GDPR). We do not sell personal data. If TimeToShine were ever transferred to another
+operator, you would be informed beforehand.</p>
+
+<h2 id="retention">6. How long we keep data</h2>
+<table>
+  <tr><th>Data</th><th>Kept until</th></tr>
+  <tr><td>Your alarms and your settings</td>
+  <td>On your phone only, until you delete the alarm, clear the app's data or uninstall the
+  app.</td></tr>
+  <tr><td>Error reports at Sentry</td><td>30 days, then Sentry deletes them.</td></tr>
+  <tr><td>Firebase installation ID and the requests of <a href="#appstatus">2.3</a></td><td>The ID
+  stays on your phone until you uninstall the app or clear its data. Google keeps it and the data of a
+  request as described in <a href="https://firebase.google.com/support/privacy">privacy and security in
+  Firebase</a>.</td></tr>
+  <tr><td>Emails you send us</td><td>As long as needed to handle your request, then deleted.</td></tr>
+</table>
+
+<h2 id="deletion">7. Deleting your data</h2>
+<p>There is no account to delete. Everything the app knows about you is on your phone: delete an alarm
+in the app, or remove everything at once by uninstalling the app or with <em>Settings</em>,
+<em>Apps</em>, <em>TimeToShine</em>, <em>Storage</em>, <em>Clear data</em> in Android. Error reports
+already sent carry no name and run out by themselves after 30 days; if you want one removed sooner,
+write to us with the day and time it happened and your phone's model, and we will look for it.</p>
+
+<h2 id="security">8. Security</h2>
+<p>Your alarms are kept in the app's private storage, which other apps cannot read. Everything the app
+sends (error reports, the questions to Firebase) is encrypted in transit (HTTPS/TLS). No system is perfectly secure,
+and we will inform you and the supervisory authority as the GDPR requires should a breach affect your
+data.</p>
+
+<h2 id="rights">9. Your rights</h2>
+<p>Under the GDPR you have the right to access your data (Art. 15), to have it rectified (Art. 16),
+erased (Art. 17) or its processing restricted (Art. 18), to receive it in a portable format (Art. 20),
+and to object to processing that rests on our legitimate interests (Art. 21). We make no automated
+decisions about you. To exercise a right, email
+<a href="mailto:devaseyori@gmail.com">devaseyori@gmail.com</a>. Since the app has no accounts, the only
+data we could hold about you is an error report, which carries no name: tell us the day and time and
+your phone's model so we can find it.</p>
+<p>You also have the right to lodge a complaint with a supervisory authority (Art. 77 GDPR), in
+particular in the EU member state of your residence. A list of the German supervisory authorities is
+published by the Federal Commissioner for Data Protection at
+<a href="https://www.bfdi.bund.de/EN/Service/Anschriften/Laender/Laender-node.html">bfdi.bund.de</a>.</p>
+<p>None of what the app does rests on your consent, so there is none to withdraw: the error reports can
+be switched off in the settings, and the questions to Firebase end when the app is uninstalled.</p>
+
+<h2 id="children">10. Children</h2>
+<p>TimeToShine is an alarm clock for a general audience. The app does not ask for anybody's age and
+stores none, shows no ads and has nothing to buy. It is not directed at children under 13, and we do not
+knowingly process their data. Parents or guardians who believe a child under 13 is using the app can
+write to <a href="mailto:devaseyori@gmail.com">devaseyori@gmail.com</a>.</p>
+
+<h2 id="changes">11. Changes to this policy</h2>
+<p>We update this policy when the app changes what it does with data, for example before it starts to
+show ads or uses a new service. The date at the top shows the current version. The full history of this
+text is kept in the app's source repository.</p>
+
+<h2 id="contact">12. Contact</h2>
+<p>Wavori (Walid) &middot;
+<a href="mailto:devaseyori@gmail.com">devaseyori@gmail.com</a></p>
+
+<footer>
+<p>What Sentry records and where:
+<a href="https://docs.sentry.io/platforms/dart/guides/flutter/data-management/data-collected/">data collected by the Flutter SDK</a>,
+its <a href="https://sentry.io/legal/dpa/">data processing addendum</a>,
+<a href="https://sentry.io/changelog/data-storage-location-in-germany-is-generally-available">data storage in Germany</a> and
+<a href="https://www.dataprivacyframework.gov/participant/5869">its Data Privacy Framework certification</a>.
+What Firebase records: <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase's
+data disclosure for Android</a>.</p>
+</footer>
+</main>
+</body>
+</html>
